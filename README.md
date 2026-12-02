@@ -10,7 +10,7 @@
 
 ### What I'm working on
 ---
-- **Software-defined radio:** capturing and visualizing live RF with an RTL-SDR on a Raspberry Pi. FM demodulation is next.
+- **Software-defined radio:** capturing and visualizing live RF with an RTL-SDR on a Raspberry Pi. 
 - **C++:** getting deeper into modern C++ through a grid pathfinding project.
 - **Problem solving:** practicing LeetCode regularly.
 
