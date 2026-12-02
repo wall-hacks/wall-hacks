@@ -16,8 +16,8 @@
 
 ### Background
 ---
-- M.S. from WGU. Coursework covered Linux and bash scripting, cybersecurity, and AI/ML.
-- B.S. in Computer Science.
+- M.S. in Computer Science. Coursework covered Linux and bash scripting, cybersecurity, and AI/ML.
+- B.S. in Information Technology.
 - Hands-on IT and systems experience in higher education and government contracting.
 
 ---
