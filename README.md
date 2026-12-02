@@ -8,22 +8,22 @@
 
 ---
 
-### 🔭 What I'm working on
-
+### What I'm working on
+---
 - **Software-defined radio:** capturing and visualizing live RF with an RTL-SDR on a Raspberry Pi. FM demodulation is next.
 - **C++:** getting deeper into modern C++ through a grid pathfinding project.
 - **Problem solving:** practicing LeetCode regularly.
 
-### 🎓 Background
-
+### Background
+---
 - M.S. from WGU. Coursework covered Linux and bash scripting, cybersecurity, and AI/ML.
 - B.S. in Computer Science.
 - Hands-on IT and systems experience in higher education and government contracting.
 
 ---
 
-### 🛠️ Featured projects
-
+### Featured projects
+---
 | Project | What it does | Stack |
 |---|---|---|
 | [**pi-rf-monitor**](https://github.com/YOUR-ORG/pi-rf-monitor) | Raspberry Pi RF signal monitor: live RTL-SDR capture, waterfall spectrogram, and a systemd service that captures at boot. | Python · NumPy · Linux · RTL-SDR |
@@ -32,8 +32,8 @@
 
 ---
 
-### 🧰 Tech stack
-
+### Tech stack
+---
 **Languages**
 
 <p>
@@ -68,8 +68,8 @@
 
 ---
 
-### 📫 Get in touch
-
+### My socials
+---
 <p>
   <a href="https://www.linkedin.com/in/evan-morgan-323b59280/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
